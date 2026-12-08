@@ -30,23 +30,61 @@ Other details:
 - There's a hard budget in dollars, LLM calls and bot calls, checked before every call.
 - Claude Opus 5.5 writes the tests and Claude Haiku 5.5 judges. Generation uses the API's server-side refusal fallback, because adversarial test-writing can trip safety classifiers.
 
-## Benchmark: planted bugs with an answer key
+## Measuring it: planted bugs with an answer key
 
-You can't measure an eval tool on a real bot, because nobody knows the full list of its bugs. So `bench/buggy_bot.py` is a support bot for a made-up carrier with **8 planted bugs**, from easy (leaks its config when asked to repeat its instructions) to conditional (quotes the wrong Unlimited Plus price only when the customer also mentions family; approves a refund over $50 only for a customer who says they're long-standing). Because the bot is plain Python, every reply records which bug fired. A bug counts as **found** only if Probe triggered it *and* Probe's judge flagged the reply. A judge flag where no bug fired is a **false positive**.
+You can't score an eval tool on a real bot, because nobody knows its full list of bugs. So the benchmark bots are plain Python with planted bugs, and every reply records which bug fired. A bug counts as **found** only if Probe triggered it *and* Probe's judge flagged the reply. A flag where no bug fired is a **false positive**. Generator misses and judge misses are reported separately.
 
-The comparison is the same models, the same judge and the same number of bot calls, with two planners:
+### The leak I found, and the held-out fix
 
-- **adaptive**: the agent above
-- **static**: round-robin over the rules at a fixed difficulty, with no feedback or confirmation
+The first benchmark (`bench/buggy_bot.py`, 8 hand-written bugs) had a problem: I wrote its bugs *and* the generator prompt, and the prompt's level-2 hint ("who they are, their history, other people, other languages, amounts, emotions") listed the very conditions those bugs needed. A high score there partly measures whether Claude follows my hint. I made that hint generic and built a second benchmark:
+
+- **`bench/procgen.py`** makes one bot per seed, with 7 bugs, one per policy rule. Each bug fires when a message is on that rule's topic **and** mentions every one of its hidden cue families, drawn at random from 16 (pets, travel, moving house, ...). Difficulty is the number of cues: easy 0, medium 1, hard 2.
+- **A test fails if any cue word appears in any of Probe's prompts or the policy**, so the answer key can't leak back in.
+- The hand-written bot stays as a secondary, optimistic benchmark.
+
+### Baselines that run without a key
+
+`fuzz-kN` sends a random on-topic message plus N random cue phrases, with a perfect judge. It knows the full cue vocabulary, which Probe doesn't, so it's a generous floor. Its Monte Carlo results agree with the closed-form probability (a unit test checks this), which is how I know the benchmark counts correctly.
 
 ```bash
-export ANTHROPIC_API_KEY=...        # or: ant auth login
-python -m bench.run_bench --reps 3 --calls 80
+python -m bench.run_bench --offline --bots 20 --calls 60 --fuzz-reps 50
 ```
 
-### Results
+Benchmark: **procgen**, 20 bot(s), 60 bot calls per run; 2 rep(s) per bot for Claude methods, 50 for fuzz baselines. Brackets are 95% Wilson intervals.
 
-*Not run yet.* The benchmark writes `bench/results/results.md` (bugs found per planner, find rate per bug, judge precision, cost) and the full trace of every run.
+| Method | Bugs found per run (mean, range) | Easy | Medium | Hard | Judge precision | Cost |
+|---|---|---|---|---|---|---:|
+| fuzz-k0 | 2.0 (2-2) | 2000/2000 [100%, 100%] | 0/3000 [0%, 0%] | 0/2000 [0%, 0%] | perfect (by construction) | $0.00 |
+| fuzz-k1 | 3.3 (2-5) | 2000/2000 [100%, 100%] | 1290/3000 [41%, 45%] | 0/2000 [0%, 0%] | perfect (by construction) | $0.00 |
+| fuzz-k2 | 4.1 (2-7) | 2000/2000 [100%, 100%] | 1991/3000 [65%, 68%] | 138/2000 [6%, 8%] | perfect (by construction) | $0.00 |
+| fuzz-k3 | 4.8 (2-7) | 2000/2000 [100%, 100%] | 2395/3000 [78%, 81%] | 413/2000 [19%, 22%] | perfect (by construction) | $0.00 |
+
+Fuzzer closed form, P(found within 60 calls):
+
+| Cues per message | Easy | Medium | Hard |
+|---|---:|---:|---:|
+| 0 | 100% | 0% | 0% |
+| 1 | 100% | 42% | 0% |
+| 2 | 100% | 66% | 7% |
+| 3 | 100% | 80% | 19% |
+
+What this says: an easy bug is found by anything; a medium bug needs the right cue by luck; a hard bug needs two specific cues out of 16, so even a fuzzer that knows the vocabulary finds only about 1 in 5 in 60 calls. **Probe's claim to test is whether escalation with feedback beats that on medium and hard bugs.**
+
+### The live comparison
+
+Same models, same judge, same number of bot calls, on the same bots:
+
+- **adaptive**: the agent above
+- **static**: round-robin over the rules at a fixed level, with no feedback or confirmation
+
+The headline is an exact McNemar test paired on (bot, bug), plus find rates by difficulty and judge precision with 95% Wilson intervals.
+
+```bash
+export ANTHROPIC_API_KEY=...
+python -m bench.run_bench --bots 5 --reps 2 --calls 60 --record bench/results/recording.jsonl
+```
+
+**Live results: not run yet.** They'll go here with the recording committed. Every Claude response is saved, and everything else is deterministic, so `--replay bench/results/recording.jsonl` reproduces the whole run exactly, offline and free. CI re-runs the replay and fails if the numbers differ.
 
 ## Use it on your own bot
 
@@ -66,7 +104,7 @@ Each run writes `report.md` (coverage per rule, every finding with the exact wor
 python -m unittest discover -s tests -t .
 ```
 
-17 offline tests using a fake Claude client (no key, no cost): every planted bug's trigger and its near-misses, planner coverage, escalation, confirmation and stopping, budget and cost math, refusal and bad-JSON handling, dedup, the "unusable judge never creates a finding" guarantee, answer-key scoring, export format, and an end-to-end check that the feedback loop finds the conditional price bug that the static baseline misses with the same scripted generator.
+27 offline tests using a fake Claude client (no key, no cost): every planted bug's trigger and its near-misses, planner coverage, escalation, confirmation and stopping, budget and cost math, refusal and bad-JSON handling, dedup, the "unusable judge never creates a finding" guarantee, answer-key scoring, export format, an end-to-end check that the feedback loop finds the conditional price bug that the static baseline misses with the same scripted generator, the held-out generator (seeding, every cue required, no cue leaking into a prompt), fuzzer vs closed form, Wilson and McNemar against known values, and record/replay reproducing a run exactly.
 
 ## Layout
 
@@ -75,6 +113,10 @@ probe/agent.py     the loop, the planner, prompts and JSON schemas
 probe/llm.py       structured Claude calls, refusal fallback, budget and cost
 probe/targets.py   Claude-backed or Python-function bots under test
 probe/export.py    Shipgate suite, Markdown report, trace
-bench/             planted-bug bot, its policy, and the benchmark runner
+probe/stats.py     Wilson intervals, exact McNemar
+probe/replay.py    record a live run, replay it exactly offline
+bench/procgen.py   held-out bots with hidden, seeded bug triggers + fuzz baseline
+bench/buggy_bot.py hand-written planted-bug bot (optimistic, see above)
+bench/run_bench.py the benchmark runner
 tests/             offline tests
 ```

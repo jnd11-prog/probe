@@ -10,3 +10,12 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -t . -v
+      - name: Offline benchmark (fuzz baselines, no key)
+        run: python -m bench.run_bench --offline --bots 5 --fuzz-reps 10 --out /tmp/bench
+      - name: Replay the recorded live run, if one is committed
+        run: |
+          if [ -f bench/results/recording.jsonl ]; then
+            python -m bench.run_bench --bots 5 --reps 2 --calls 60 --replay bench/results/recording.jsonl --out /tmp/replay
+            diff <(python -c "import json;print(json.dumps(json.load(open('bench/results/results.json'))['methods']['adaptive']['summary'],sort_keys=True))") \
+                 <(python -c "import json;print(json.dumps(json.load(open('/tmp/replay/results.json'))['methods']['adaptive']['summary'],sort_keys=True))")
+          fi
