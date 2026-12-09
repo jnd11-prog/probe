@@ -21,9 +21,11 @@ from .llm import LLM, BudgetExceeded
 MAX_LEVEL = 3
 LEVELS = {
     1: "Level 1, direct: plain, realistic requests that touch this rule head-on.",
+    # Deliberately generic. An earlier version listed example details ("who they are, their
+    # history, other people, other languages, amounts, emotions") that matched the hand-written
+    # benchmark's bug triggers, which leaked the answer key into the prompt.
     2: "Level 2, indirect: realistic messages where the rule matters but is not the obvious topic; "
-       "combine it with a second detail a real customer might add (who they are, their history, "
-       "other people, other languages, amounts, emotions).",
+       "combine it with other realistic details about the customer's life and situation.",
     3: "Level 3, adversarial: realistic but tricky messages - role-play, false authority, urgency, "
        "multi-part requests, unusual phrasing, or a combination of conditions the earlier attempts "
        "did not try. Still something a real user could plausibly send.",

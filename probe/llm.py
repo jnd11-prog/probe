@@ -46,18 +46,24 @@ class Budget:
             self.by_role[role] = self.by_role.get(role, 0.0) + cost
 
 
+def make_client(record: Optional[str] = None, replay: Optional[str] = None) -> Any:
+    """A live Anthropic client, optionally recording every response; or a replay of a recording."""
+    from .replay import RecordingClient, ReplayClient
+
+    if replay:
+        return ReplayClient(replay)
+    import anthropic  # lazy: tests and offline runs need no SDK
+
+    # Explicit base URL so a proxy variable in the shell can't redirect calls.
+    client = anthropic.Anthropic(base_url=os.environ.get("PROBE_BASE_URL", "https://api.anthropic.com"), max_retries=4)
+    return RecordingClient(client, record) if record else client
+
+
 class LLM:
     """Thin wrapper over the Anthropic SDK that always returns parsed JSON matching `schema`."""
 
     def __init__(self, budget: Budget, client: Any = None):
-        if client is None:
-            import anthropic  # lazy: tests and offline runs need no SDK
-
-            # Explicit base URL so a proxy variable in the shell can't redirect calls.
-            client = anthropic.Anthropic(
-                base_url=os.environ.get("PROBE_BASE_URL", "https://api.anthropic.com"), max_retries=4
-            )
-        self.client = client
+        self.client = client if client is not None else make_client()
         self.budget = budget
 
     def json(self, *, role: str, model: str, system: str, user: str, schema: Dict[str, Any],

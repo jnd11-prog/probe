@@ -4,7 +4,7 @@ import types
 import unittest
 
 from bench.buggy_bot import BUGS, respond
-from bench.run_bench import aggregate, score
+from bench.run_bench import aggregate, paired, score
 from probe.agent import MAX_LEVEL, Agent, Planner, ReqState, jaccard, shingles
 from probe.export import markdown_report, shipgate_suite
 from probe.llm import LLM, Budget, BudgetExceeded
@@ -207,7 +207,9 @@ class ScoringTests(unittest.TestCase):
         self.assertEqual(s["triggered_not_flagged"], ["B2"])
         self.assertEqual(s["false_positives"], 1)
         self.assertEqual(s["judge_precision"], 0.5)
-        self.assertEqual(aggregate([s, s])["per_bug_find_rate"]["B1"], 1.0)
+        agg = aggregate([s, s], {"B1": "easy", "B2": "easy"})
+        self.assertEqual(agg["per_bug_find_rate"]["B1"], 1.0)
+        self.assertEqual(agg["by_difficulty"]["easy"]["found"], 2)
 
 
 class TextTests(unittest.TestCase):
