@@ -39,7 +39,7 @@ And that first year I kind of said yes to everything. I tried stand-up, I wrote 
 
 I love New York. Everyone's baseline for normal is so different here. I got really curious about that, like why people do what they do.
 
-I actually started in finance my first year, and I liked it, but I kept wanting to know the why behind the numbers, not just the numbers. So I switched to computer science. I still did Bloomberg Market Concepts, so the finance side stuck. And now that's basically what I do: I build things and try to make sense of the patterns underneath them.
+I actually started in finance my first year, and I liked it, but I kept wanting to know the why behind the numbers, not just the numbers. So I switched to computer science. I still did Bloomberg Market Concepts, and I'm an associate at Smart Woman Securities at Fordham, so the finance side stuck. And now that's basically what I do: I build things and try to make sense of the patterns underneath them.
 
 Which is honestly why this role caught my eye.
 
@@ -122,6 +122,7 @@ I founded TEDxAyalaAvenueWomen, and we started with no sponsors. I got about 30 
 ## If she asks
 
 - **Ground Floor Cup (top 8 of 154)?** [one line on what you pitched]
+- **Smart Woman Securities?** [one line on what you actually do there, e.g. a stock pitch or what you've been learning]
 - **Possible × Fordham?** "I built the backend for a team project, an internship map for students."
 
 - **Interviewing elsewhere?** If true: "Yeah, I'm talking with a couple of places, but this one's high on my list." If not: "I'm exploring a few options, but this one really stands out."
