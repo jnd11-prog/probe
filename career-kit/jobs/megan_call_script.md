@@ -189,3 +189,28 @@ React to her answers. "Oh, that makes sense." "Wait, really?"
 Email within a day, subject "Updated resume (graduation 2029)." Attach the PDF and mention one thing she said.
 
 **Facts:** 98% vs 24%. 25 that was really 17, then noise. 100+ prompts, 900+ frames, 6 reports. 30+ volunteers, 2 conferences, 4 events, 2,000+ people. Graduating 2029.
+
+---
+
+## Cheat sheet (glance during the call)
+
+| If she asks | Say |
+|---|---|
+| About you | Philippines → NYC alone → stand-up, haircut at 1am → finance → CS. SWS + Bloomberg. |
+| Resume 2028? | "Thought I could speedrun it. It's 2029." |
+| Why tech | Globe speaker, tech bros → "room for me" → Handshake, confidently wrong |
+| Why us | Glasses my whole life, 5-min walk. Ray-Ban Meta: AI or cool sunglasses? |
+| Data project | 25 → 17 → noise. "First thing it found was I was wrong." |
+| Another project | Book recs: 98% vs 24% |
+| Tools | Python, SQL, Tableau (Grubhub). Power BI not yet. |
+| Grubhub finding | Everyone knows it, many prefer family-owned. "Know you, don't love you." |
+| Challenge | Teleprompters, 2 days out, traded visibility. "They were just scared." |
+| Weakness | Basecamp → spreadsheet. "Usually it's a spreadsheet." |
+| Leadership | TEDx: 0 sponsors, 30 volunteers, 2,000+ people |
+| Messy data | Probe leaked the answer key |
+| Feedback | Stand-up silence = analytics |
+| About you (others) | Funny, nice glasses. "Good sign for this interview." |
+| Hybrid | "Commute shorter than this call." |
+| Pay | "Flexible. What's the range?" |
+| Blank | "Ooh, give me a sec." |
+| Your Qs | Who does well? Who'd I work with? Next steps? |
