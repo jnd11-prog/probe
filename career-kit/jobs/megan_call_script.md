@@ -64,6 +64,9 @@ So the first thing my tool ever found was that I was wrong. Which, honestly, fai
 
 **If she wants another:** I also made a book recommender. AI loves making up books that don't exist, so I made it only pick from a real list. Then I tested it. It got the right kind of book like 98% of the time, and random picks got 24.
 
+**Or the Possible one:** And at Possible, I also did a housing price prediction. [what it predicted, e.g. rent by neighborhood]. That one was more classic data: cleaning a messy dataset and building a model.
+- If she asks how it did: [one real number], or "it was decent, but the more interesting part was [what surprised you]."
+
 ---
 
 ## Tools
@@ -254,7 +257,7 @@ Email within a day, subject "Updated resume (graduation 2029)." Attach the PDF a
 | Why tech | Globe speaker, tech bros → "room for me" → Handshake, confidently wrong |
 | Why us | Glasses my whole life, 5-min walk. Ray-Ban Meta: AI or cool sunglasses? |
 | Data project | 25 → 17 → noise. "First thing it found was I was wrong." |
-| Another project | Book recs: 98% vs 24% |
+| Another project | Book recs: 98% vs 24%. Or Possible housing prediction. |
 | Tools | Python, SQL, Tableau (Grubhub). Power BI not yet. |
 | Grubhub finding | Everyone knows it, many prefer family-owned. "Know you, don't love you." |
 | Challenge | Teleprompters, 2 days out, traded visibility. "They were just scared." |
