@@ -274,3 +274,15 @@ Email within a day, subject "Updated resume (graduation 2029)." Attach the PDF a
 | 3 words | Curious, funny, stubborn (good way) |
 | Blank | "Ooh, give me a sec." |
 | Your Qs | Who does well? Who'd I work with? Next steps? |
+
+---
+
+## Round 2: connecting projects to store operations
+
+Megan's octopus: store ops is the body, the arms are visual merchandising, supply chain and the stores. They want enthusiasm, analytical skills, and **adaptability**. Answer with STAR (situation, task, action, result).
+
+- **Shipgate:** "Retail tests stuff all the time, a new display, a new promo. Shipgate is about telling a real lift from noise, so nobody makes a call off a number that just looked good."
+- **Possible × Fordham:** "I built the backend that pulled messy data into one place so the team could act on it. That's kind of store ops: lots of departments, one place to see what's going on."
+- **TEDx:** "30-plus volunteers, speakers, venues, no budget, and plans changing constantly. Two days out we had to find teleprompters. That's the adaptability she mentioned."
+- **Handshake:** "Going through 900-plus frames and turning the weird failures into six clear reports. Same muscle as spotting which stores are off and explaining why."
+- **Grubhub:** "Everyone knew the brand, but they'd rather go family-owned. That gap between awareness and how people feel is exactly what I'd want to look at for For Eyes."
