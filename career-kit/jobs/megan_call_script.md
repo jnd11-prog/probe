@@ -122,7 +122,7 @@ I don't really think in titles yet. I'd want to be the person people go to when 
 I write, I've done stand-up. Oh, and I made a soccer game to teach my partner Tagalog. You only level up if you get the phrases right. He plays it a lot. I honestly can't tell if he's learning or just really competitive. Need more data. *(laugh)*
 
 **What would people say about you?**
-[something someone actually said]
+Ooh. Okay, I think they'd say I'm funny? And people always comment on my glasses, which, for this interview, feels like a good sign. *(laugh)* But honestly, the thing my friends actually tease me about is I always ask, wait, but is that actually true? Like, I can't let it go.
 
 **Heavy workload?**
 I'm kind of ruthless about it. During TEDx I'd write everything down and go, okay, if this doesn't happen, does anyone notice? And like half the list, no. So I'd just do the other half really well.
