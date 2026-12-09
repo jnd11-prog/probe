@@ -37,7 +37,7 @@ So I'm Shelomi, I'm a CS student at Fordham. I'm from the Philippines, and I mov
 
 And that first year I kind of said yes to everything. I tried stand-up, I wrote TV comedy pilots, I cut my own hair at 1 in the morning. *(pause)* And I noticed I get more laughs when I'm trying to be serious.
 
-But the biggest thing New York taught me is that everyone's baseline for normal is so different here. I got really curious about that, like why people do what they do.
+I love New York. Everyone's baseline for normal is so different here. I got really curious about that, like why people do what they do.
 
 I actually started in finance my first year, and I liked it, but I kept wanting to know the why behind the numbers, not just the numbers. So I switched to computer science. I still did Bloomberg Market Concepts, so the finance side stuck. And now that's basically what I do: I build things and try to make sense of the patterns underneath them.
 
@@ -56,7 +56,7 @@ But she said that was exactly the problem. Too many people in tech come from the
 
 So I started exploring. At Handshake I did AI evaluation: over 100 adversarial prompts, basically trying to trick the models on purpose, more than 900 video frames. What surprised me was how confidently wrong the models could be. A really convincing answer, and then you look closer and they'd completely misread the image. I wrote six reports, looking for the patterns, not just the mistakes.
 
-And that's when I realized I love technology. Not the shiny new thing, but figuring out why something that looks right isn't. I went from thinking I didn't belong to realizing being an outsider might actually be useful. I'm still learning a lot, and that's what excites me.
+And that's when I realized I love technology. Not the shiny new thing, but figuring out why something that looks right isn't.
 
 ---
 
@@ -92,17 +92,17 @@ Okay, so two days before our TEDx event in Manila, some of our speakers started 
 
 I'll admit, my first instinct was to tell them we couldn't do it. But then I thought, wait, they're trusting us with their stories, and if a teleprompter would make them feel more comfortable, I wanted to at least try. So I started asking around. One of our speakers knew someone in the livestreaming industry. And I thought, okay, we don't have money, but we do have an audience, a platform, maybe we can help each other. So I proposed a trade: visibility through TEDx in exchange for the teleprompters. And we got them without spending money we didn't have.
 
-But what stayed with me was that my first reaction was to see it as an inconvenience, when really they were just nervous. They wanted to do their best. TEDx taught me that being resourceful isn't always about having the answer right away. It's about listening, asking for help, and finding something that works for everyone.
+And honestly, my first reaction was annoyance. Then I realized they were just scared. They were about to tell the most personal stories of their lives in front of hundreds of people.
 
 ---
 
 ## "What's your biggest weakness?"
 
-I think I sometimes get too excited about my own ideas and assume everyone else will be too. When I was leading TEDxAyalaAvenueWomen, I found this project management tool called Basecamp and thought it was perfect. It looked so professional. But nobody was using it. And I was frustrated. I remember thinking, "Guys, I'm giving you this great tool for free. Can we at least give it a chance?"
+I think I sometimes get too excited about my own ideas and assume everyone else will be too. When I was leading TEDxAyalaAvenueWomen, I found this project management tool called Basecamp and thought it was perfect. It looked so cool, and we even got a discount on it. But nobody was using it. And I was frustrated. I remember thinking, "Guys, I'm giving you this great tool for free. Can we at least give it a chance?"
 
 But eventually I realized I was trying to convince them more than solve the problem. So I talked to the team, and we switched to a shared spreadsheet. A little humbling, because apparently Excel was what everyone wanted. But it worked. People actually started updating their tasks.
 
-Now I try to involve people earlier, ask what they actually need, and test my assumptions before I get too attached. Sometimes being a good leader means letting go of an idea you really like.
+I still do it, to be honest. I'll find some tool at midnight and want everyone on it by morning. Now I just ask first. Usually the answer is a spreadsheet.
 
 ---
 
@@ -157,28 +157,58 @@ Subject: "Updated resume (graduation 2029)". Within a day, email MMcDonald2.ext@
 
 ## More questions she might ask
 
-What she's really checking, and an angle worth exploring out loud.
+Rough answers in your voice. Say them your way.
 
-**About you**
-- *What are you looking for in an internship?* She's checking you'll be happy here. Angle: you've only ever tested your own projects; you want to see what happens when the data is real and someone's decision depends on it.
-- *Where do you see yourself in a few years?* She wants direction, not a title. Angle: the kind of question you want to be the person who answers.
-- *What do you do outside school?* She's seeing if you're fun to work with. The Tagalog football game is a great one, with the open question of whether your partner is learning or just competitive.
-- *What would people say about you?* Use something someone actually said, even if it's funny.
-- *How do you handle a heavy workload?* Interesting angle: what you let slide, not just what you got done.
+### About you
 
-**About the work**
-- *Ever worked with messy data?* Your best material: Probe, where the benchmark was secretly giving away the answers. The fun part is how you noticed.
-- *How would you explain something technical to a non-technical person?* Think of what your friends' eyes glazed over at, and what made them lean in.
-- *Tell me about a team.* Possible × Fordham or TEDx. A disagreement is more memorable than a smooth project.
-- *Feedback you didn't like?* Stand-up gives you this for free. The audience is brutally honest.
-- *Something you taught yourself recently?* The how is more interesting than the what.
-- *Everything's urgent, how do you prioritize?* The two days before TEDx.
+**What are you looking for in an internship?**
+Real data, honestly. Everything I've tested so far is my own stuff, so if I'm wrong, the only person who loses is me. I want to see what it's like when someone actually makes a decision off what I found. And people who know way more than me, so I can steal how they think.
 
-**About the company**
-- *What do you know about the role?* Say it the way you'd explain it to a friend.
-- *Which of our brands do you know?* Whatever's on your face right now.
-- *Hybrid / in office?* Five-minute walk. Easy win, and a little funny.
-- *Why us over somewhere else?* The smart-glasses question is the one you actually want answered.
+**Where do you see yourself in a few years?**
+I don't really think in titles yet. I think about questions. Like, I'd want to be the person someone comes to when a number looks weird and they want to know if it's real. Whatever that job's called.
+
+**What do you do outside school?**
+I write, I've done stand-up. And I made a football game to teach my partner Tagalog. You build a soccer career, and you only get better if you get the phrases right. He's playing it a lot. I genuinely can't tell yet if he's learning Tagalog or just really competitive. I need more data. *(laugh)*
+
+**What would people say about you?**
+[Something a real person said. e.g. a friend calling you "the one who asks 'but is that actually true?'"]
+
+**How do you handle a heavy workload?**
+I'm pretty ruthless about what gets dropped. During TEDx I'd write down everything, then ask, if this doesn't happen, does anyone notice? Half the list, nobody would. So I'd do the other half really well.
+
+### About the work
+
+**Ever worked with messy data?**
+Yeah. With Probe, my red-teaming project, I built a test to see how well my agent found bugs. And the scores looked great. Weirdly great. So I dug in, and it turned out the answers were leaking into the prompt. The test was basically handing it the answer key. So I rebuilt it with hidden, random bugs, and the real score was way lower. Kind of a bummer, but at least it was real.
+
+**How would you explain something technical to a non-technical person?**
+I explain my projects to my friends a lot, and I can see the exact second they stop listening. It's always when I say how it works. They lean in when I say what went wrong. So I lead with the story: "it said 25 points better, it was actually noise." Then the details, if they want them.
+
+**Tell me about a team.**
+At Possible × Fordham I was on a four-person team building an internship map, and I did the backend. [A real moment: a disagreement, a decision you pushed for or let go of, what happened.]
+
+**Feedback you didn't like?**
+Stand-up. You don't even get feedback, you get silence. The jokes I loved most were the ones that died. And the stuff I said almost as an aside got laughs. So I stopped trusting what I thought was funny and started watching what people actually reacted to. Which, now that I say it out loud, is basically analytics.
+
+**Something you taught yourself recently?**
+[Pick the newest real one: Cloudflare Workers for Laro, AWS for dogear.] I usually learn by breaking things. I build the smallest version, it breaks, and I read the docs for the exact thing that broke.
+
+**Everything's urgent, how do you prioritize?**
+Two days before TEDx, everything was urgent. The thing that helped was asking, what happens on stage if this isn't done? The teleprompters mattered because speakers were scared. Half the other stuff, nobody would ever see.
+
+### About the company
+
+**What do you know about the role?**
+From what I understand, you'd take sales data, like how frames and sunglasses are selling across stores and regions, and turn it into something the business can act on. Dashboards, reports, figuring out why a number moved. Is that roughly right?
+
+**Which of our brands do you know?**
+*(touch your glasses)* Well, I'm probably wearing one. [Brand of your glasses, if it's theirs.] Ray-Ban, Oakley, Sunglass Hut. And honestly, I learned a lot of the others are yours while researching. I didn't realize how much of the eyewear world is one company.
+
+**Hybrid / in office?**
+Totally fine. The office is literally a five-minute walk from my place. My commute would be shorter than this call.
+
+**Why us over somewhere else?**
+Because I actually want to know the answer to the smart-glasses question. Are those new customers, or people who'd have bought regular sunglasses anyway? I don't think anywhere else would let me look at that data.
 
 **Logistics**
 - Graduation: May 2029
