@@ -39,9 +39,7 @@ And that first year I kind of said yes to everything. I tried stand-up, I wrote 
 
 I love New York. Everyone's baseline for normal is so different here. I got really curious about that, like why people do what they do.
 
-I actually started in finance my first year, and I liked it, but I kept wanting to know the why behind the numbers, not just the numbers. So I switched to computer science. I still did Bloomberg Market Concepts, and I'm an associate at Smart Woman Securities at Fordham, so the finance side stuck. And now that's basically what I do: I build things and try to make sense of the patterns underneath them.
-
-Which is honestly why this role caught my eye.
+I actually started in finance my first year, and I liked it, but I kept wanting to know the why behind the numbers, not just the numbers. So I switched to computer science. I still did Bloomberg Market Concepts, and I'm an associate at Smart Woman Securities at Fordham, so the finance side stuck.
 
 **Resume date (its own beat, right after):**
 Oh, quick thing. The resume you have says 2028. When I switched, I thought I could accelerate and still finish in 2028, but with all the CS requirements, 2029 is more realistic. I'll send you the updated one.
