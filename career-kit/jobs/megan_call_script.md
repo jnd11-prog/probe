@@ -64,8 +64,8 @@ So the first thing my tool ever found was that I was wrong. Which, honestly, fai
 
 **If she wants another:** I also made a book recommender. AI loves making up books that don't exist, so I made it only pick from a real list. Then I tested it. It got the right kind of book like 98% of the time, and random picks got 24.
 
-**Or the Possible one:** And at Possible, I also did a housing price prediction. [what it predicted, e.g. rent by neighborhood]. That one was more classic data: cleaning a messy dataset and building a model.
-- If she asks how it did: [one real number], or "it was decent, but the more interesting part was [what surprised you]."
+**Or the Possible one:** At Possible I built a model to spot underpriced homes, 1,460 sales from Ames, Iowa. My first model had $32K of error, which is too much if you're hunting for homes 10 to 15% underpriced. So I switched to a random forest with more features and got it to $17K, about 10% of a typical home. Then I checked it five different ways so it wasn't one lucky split. And the part I liked most was turning it into a rule: flag anything listed $25 to 30K under the estimate.
+- Funny detail: the first model scored $73 of error, which looked amazing, but it had just memorized the homes. Same lesson as Shipgate, honestly.
 
 ---
 
