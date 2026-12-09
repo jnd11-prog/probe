@@ -155,38 +155,37 @@ Subject: "Updated resume (graduation 2029)". Within a day, email MMcDonald2.ext@
 
 ---
 
-## More questions she might ask (think it through live, no script)
+## More questions she might ask
 
-For each one: pause, say what you're weighing out loud, then land on one real example. It's fine to say "let me think about that for a sec."
+What she's really checking, and an angle worth exploring out loud.
 
 **About you**
-- *What are you looking for in an internship?* Think about what you'd want to come out of the summer knowing that you don't know now.
-- *Where do you see yourself in a few years?* What kind of problems do you want to be working on, more than what job title?
-- *What do you do outside school?* Whatever you'd actually talk about with a friend: writing, stand-up, the Tagalog game.
-- *What would your friends or teammates say about you?* Think of something someone actually said to you.
-- *How do you handle a heavy workload?* Think of a real week where everything stacked up. What did you drop, what did you keep?
+- *What are you looking for in an internship?* She's checking you'll be happy here. Angle: you've only ever tested your own projects; you want to see what happens when the data is real and someone's decision depends on it.
+- *Where do you see yourself in a few years?* She wants direction, not a title. Angle: the kind of question you want to be the person who answers.
+- *What do you do outside school?* She's seeing if you're fun to work with. The Tagalog football game is a great one, with the open question of whether your partner is learning or just competitive.
+- *What would people say about you?* Use something someone actually said, even if it's funny.
+- *How do you handle a heavy workload?* Interesting angle: what you let slide, not just what you got done.
 
 **About the work**
-- *Have you worked with messy or incomplete data?* Think of the moment you found something wrong in your own data (the leaking benchmark in Probe, the noisy Shipgate result). What tipped you off?
-- *How would you explain a technical finding to someone non-technical?* Think of a time you explained one of your projects to a friend. What did you cut out?
-- *Tell me about working on a team.* Possible × Fordham or TEDx. What did you own, and where did you disagree with someone?
-- *Tell me about a time you got feedback you didn't like.* Basecamp works, or something from stand-up. What did you do with it?
-- *What's something you taught yourself recently?* Pick the most recent real one and how you went about it.
-- *How do you prioritize when everything feels urgent?* Think of the two days before TEDx.
+- *Ever worked with messy data?* Your best material: Probe, where the benchmark was secretly giving away the answers. The fun part is how you noticed.
+- *How would you explain something technical to a non-technical person?* Think of what your friends' eyes glazed over at, and what made them lean in.
+- *Tell me about a team.* Possible × Fordham or TEDx. A disagreement is more memorable than a smooth project.
+- *Feedback you didn't like?* Stand-up gives you this for free. The audience is brutally honest.
+- *Something you taught yourself recently?* The how is more interesting than the what.
+- *Everything's urgent, how do you prioritize?* The two days before TEDx.
 
-**About the role and company**
-- *What do you know about the role?* Think about the job posting in your own words: turning sales data into decisions.
-- *Which of our brands do you know?* Name what you actually own or have walked past. Your own glasses count.
-- *Are you comfortable being in the office / hybrid?* Answer truthfully; it's a five-minute walk.
-- *What would make you choose us over another offer?* Think about what actually matters to you, not what sounds good.
+**About the company**
+- *What do you know about the role?* Say it the way you'd explain it to a friend.
+- *Which of our brands do you know?* Whatever's on your face right now.
+- *Hybrid / in office?* Five-minute walk. Easy win, and a little funny.
+- *Why us over somewhere else?* The smart-glasses question is the one you actually want answered.
 
-**Logistics (know these cold, they're not stories)**
+**Logistics**
 - Graduation: May 2029
-- Summer dates you're free: [fill in]
-- Work authorization: [your accurate answer]
-- Pay expectations, if asked: "I'm flexible. What's the range for this role?"
+- Summer dates: [fill in]
+- Work authorization: [your answer]
+- Pay, if asked: "I'm flexible. What's the range for this role?"
 
 **If you blank**
-- "That's a good question, give me a second."
-- "Can I come back to that?"
-- Ask her to clarify: "Do you mean at school or in projects?"
+- "Ooh, good question. Give me a sec."
+- "Do you mean at school or in projects?"
