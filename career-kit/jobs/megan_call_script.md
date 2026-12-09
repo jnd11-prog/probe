@@ -82,7 +82,14 @@ So my tool's first discovery was that I was wrong. Now when a number looks amazi
 
 ## "What tools do you use?"
 
-Mostly Python and SQL, and Tableau for dashboards. I used it for a research project on how people feel about Grubhub, with Wonder in the mix. [one thing you found surprising]. Excel, [what's true]. Power BI I haven't used yet, but I pick things up fast. I taught myself AWS for a project.
+Mostly Python and SQL, and Tableau for dashboards. I used it for a research project on how college students feel about Grubhub and Wonder. Excel, [what's true]. Power BI I haven't used yet, but I pick things up fast. I taught myself AWS for a project.
+
+---
+
+**If she asks what you found:**
+So almost every college student we asked had heard of Grubhub. Awareness wasn't the problem. But when we looked at how they actually felt, a lot of them said they'd rather support a family-owned restaurant. So it's this funny gap: they know you, they use you, but they don't love you. That's what got me. The number everyone tracks, whether people know you, looked great, and the thing underneath was totally different.
+
+*(Optional tie-in:)* Which is kind of what I wonder about with smart glasses. People know Ray-Ban Meta, but how do they actually feel about it?
 
 ---
 
