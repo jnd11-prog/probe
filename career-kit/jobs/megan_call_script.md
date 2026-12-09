@@ -168,6 +168,59 @@ If true: "Yeah, a couple places, but this one's really high on my list." If not:
 
 ---
 
+## Strengths
+
+**What's your biggest strength?**
+I think I notice when something's off. Like, when a number looks too good, I can't leave it alone. With my AI tool, it said 25 points better and everyone would've been happy with that. I wasn't. I dug in, and it was noise. Same with Probe, the scores were weirdly good and it turned out the test was leaking the answers. So I guess my strength is I'm kind of annoying about whether things are actually true. *(laugh)* But in a useful way.
+
+**Another one, if she asks:**
+I'm good with people who aren't technical. TEDx was basically me convincing sponsors and speakers to believe in something that didn't exist yet. So I can take something complicated and make it make sense. And it helps that I've done stand-up, I can tell when I'm losing a room.
+
+**What makes you different from other candidates?**
+Honestly, I'm a weird mix. CS, but I started in finance. I've done stand-up and TEDx. And I'm from the Philippines, so I'm used to being the outsider in the room. I think that's why I notice stuff other people skip.
+
+---
+
+## Even more questions
+
+**Why should we hire you?**
+Because I already do this for fun. *(laugh)* Like, nobody asked me to check if my tool was lying to me. I just did. And I'd really like to do that on real data, for a company I actually care about.
+
+**What's your proudest accomplishment?**
+TEDx, probably. I was a student, we had zero sponsors, and we ended up with over 2,000 people. There's this moment when the lights go down and the first speaker walks out, and you're like, oh my God, this is real.
+
+**Tell me about a time you made a mistake.**
+The 25-point thing, honestly. I was about to tell people my tool worked. And then it was noise. Glad I checked before I said anything. *(laugh)*
+
+**Tell me about a time you disagreed with someone.**
+[a real one: Possible team, TEDx, a group project. What you thought, what they thought, what happened]
+
+**How do you handle stress?**
+I kind of break it into tiny pieces. Like, what's the one thing that matters in the next hour. And honestly, I walk a lot. New York is good for that.
+
+**What do you do when you don't know something?**
+I Google it, I break it, and if I'm still stuck, I ask. I'd rather ask a dumb question early than waste a whole day.
+
+**Describe yourself in three words.**
+Curious, funny, and… I'm going to say stubborn, but in the good way. *(laugh)*
+
+**What's something not on your resume?**
+I cut my own hair. *(laugh)* No, okay, real answer: I write comedy. I've written a couple of TV pilots. Probably the most fun thing I do.
+
+**Why this internship and not a software engineering one?**
+I like building things, but what I really like is the part after, figuring out if it worked and why. That's basically analytics. And here the question is about real people buying real things.
+
+**What do you think about Ray-Ban Meta?**
+Honestly, I think it's really smart. Making it a Ray-Ban first is the whole trick, it doesn't look like a gadget. The thing I'd want to know is whether people use the smart stuff or just like how they look.
+
+**Where else are you applying?** *(if she asks who)*
+Keep it vague: "Mostly data and analytics internships here in New York."
+
+**Is there anything else you want us to know?**
+Just that I'm really excited about this one. And I live five minutes away, so I'll never be late. *(laugh)*
+
+---
+
 ## Your questions
 
 1. "You've been working with them for a while. What kind of people do really well there?"
@@ -212,5 +265,9 @@ Email within a day, subject "Updated resume (graduation 2029)." Attach the PDF a
 | About you (others) | Funny, nice glasses. "Good sign for this interview." |
 | Hybrid | "Commute shorter than this call." |
 | Pay | "Flexible. What's the range?" |
+| Strength | I notice when something's off. 25 → noise, Probe leak. |
+| Why hire you | "I already do this for fun." |
+| Proudest | TEDx: 0 sponsors → 2,000+ people |
+| 3 words | Curious, funny, stubborn (good way) |
 | Blank | "Ooh, give me a sec." |
 | Your Qs | Who does well? Who'd I work with? Next steps? |
