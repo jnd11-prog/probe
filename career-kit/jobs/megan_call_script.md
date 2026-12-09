@@ -82,7 +82,7 @@ So my tool's first discovery was that I was wrong. Now when a number looks amazi
 
 ## "What tools do you use?"
 
-Mostly Python and SQL, and Tableau for dashboards. [one real thing you built in Tableau]. Excel, [what's true]. Power BI I haven't used yet, but I pick things up fast. I taught myself AWS for a project.
+Mostly Python and SQL, and Tableau for dashboards. I used it for a research project on Wonder and Grubhub, [what the dashboard showed]. Excel, [what's true]. Power BI I haven't used yet, but I pick things up fast. I taught myself AWS for a project.
 
 ---
 
