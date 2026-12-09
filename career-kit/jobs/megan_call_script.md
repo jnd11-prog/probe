@@ -99,7 +99,7 @@ Okay, so two days before our TEDx event in Manila, some of our speakers started 
 
 I'll admit, my first instinct was to tell them we couldn't do it. But then I thought, wait, they're trusting us with their stories, and if a teleprompter would make them feel more comfortable, I wanted to at least try. So I started asking around. One of our speakers knew someone in the livestreaming industry. And I thought, okay, we don't have money, but we do have an audience, a platform, maybe we can help each other. So I proposed a trade: visibility through TEDx in exchange for the teleprompters. And we got them without spending money we didn't have.
 
-And honestly, my first reaction was annoyance. Then I realized they were just scared. They were about to tell the most personal stories of their lives in front of hundreds of people.
+Looking back, they weren't being difficult. They were just scared. They were about to tell the most personal stories of their lives in front of hundreds of people.
 
 ---
 
