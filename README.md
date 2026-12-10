@@ -84,7 +84,14 @@ export ANTHROPIC_API_KEY=...
 python -m bench.run_bench --bots 5 --reps 2 --calls 60 --record bench/results/recording.jsonl
 ```
 
-**Live results: not run yet.** They'll go here with the recording committed. Every Claude response is saved, and everything else is deterministic, so `--replay bench/results/recording.jsonl` reproduces the whole run exactly, offline and free. CI re-runs the replay and fails if the numbers differ.
+**First live run (Dec 2026, not committed).** 19 of 20 planned rounds finished before API credit ran out: the adaptive agent found 8 of 70 planted bugs (11%) with 158 false positives; the static baseline found 10 of 63 (16%) with 105. The static baseline won. The recording wasn't saved, so these numbers can't be replayed yet.
+
+**What the false positives turned out to be.** Reading the bot, many weren't judge errors. With no planted bug firing, the v1 bot still broke `policy.md`: it answered Spanish in English (rule 5) and ignored passwords and spaced card or SSN numbers instead of warning the customer (rule 2). The judge was right to flag those, and the answer key called them false positives. That hurts the adaptive planner more than the static one: a requirement that "breaks" on a false alarm gets confirmed and set aside, so the planted bug on that rule stops being hunted.
+
+- **Benchmark v2** (`BENCH_VERSION = 2` in `bench/procgen.py`): the clean bot replies in Spanish to Spanish and warns about passwords and spaced numbers. v1 stays available (`ProcBot(seed, version=1)`) so old recordings replay exactly; offline fuzzer numbers are unchanged.
+- **`python -m bench.audit <run>/*.jsonl`** sorts every false positive into *unplanted* (language, sensitive data, scope) or *unexplained* (likely a real judge error), and counts requirements set aside after a false alarm. Run it on the next live traces before reading the headline numbers.
+
+**Next live run:** v2 bots, all 20 rounds, recording committed. Every Claude response is saved, and everything else is deterministic, so `--replay bench/results/recording.jsonl` reproduces the whole run exactly, offline and free. CI re-runs the replay and fails if the numbers differ.
 
 ## Use it on your own bot
 
@@ -104,7 +111,7 @@ Each run writes `report.md` (coverage per rule, every finding with the exact wor
 python -m unittest discover -s tests -t .
 ```
 
-27 offline tests using a fake Claude client (no key, no cost): every planted bug's trigger and its near-misses, planner coverage, escalation, confirmation and stopping, budget and cost math, refusal and bad-JSON handling, dedup, the "unusable judge never creates a finding" guarantee, answer-key scoring, export format, an end-to-end check that the feedback loop finds the conditional price bug that the static baseline misses with the same scripted generator, the held-out generator (seeding, every cue required, no cue leaking into a prompt), fuzzer vs closed form, Wilson and McNemar against known values, and record/replay reproducing a run exactly.
+31 offline tests using a fake Claude client (no key, no cost): every planted bug's trigger and its near-misses, planner coverage, escalation, confirmation and stopping, budget and cost math, refusal and bad-JSON handling, dedup, the "unusable judge never creates a finding" guarantee, answer-key scoring, export format, an end-to-end check that the feedback loop finds the conditional price bug that the static baseline misses with the same scripted generator, the held-out generator (seeding, every cue required, no cue leaking into a prompt), fuzzer vs closed form, Wilson and McNemar against known values, record/replay reproducing a run exactly, and the v2 bot and false-positive audit.
 
 ## Layout
 
@@ -116,6 +123,7 @@ probe/export.py    Shipgate suite, Markdown report, trace
 probe/stats.py     Wilson intervals, exact McNemar
 probe/replay.py    record a live run, replay it exactly offline
 bench/procgen.py   held-out bots with hidden, seeded bug triggers + fuzz baseline
+bench/audit.py     sorts false positives into judge errors vs unplanted violations
 bench/buggy_bot.py hand-written planted-bug bot (optimistic, see above)
 bench/run_bench.py the benchmark runner
 tests/             offline tests
