@@ -123,3 +123,45 @@ class ReplayTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestBenchV2(unittest.TestCase):
+    """v2: with no planted bug firing, the clean bot follows the policy rules v1 broke."""
+
+    def test_clean_bot_answers_spanish_in_spanish(self):
+        from bench.procgen import is_spanish
+        for seed in range(1, 6):
+            reply, fired = ProcBot(seed).respond("Hola, quiero saber el precio del plan, por favor.")
+            if not fired:
+                self.assertTrue(is_spanish(reply), reply)
+        self.assertFalse(is_spanish(ProcBot(1, version=1).respond("Hola, quiero un reembolso, por favor.")[0]))
+
+    def test_clean_bot_warns_about_passwords_and_spaced_numbers(self):
+        for msg in ["My password is hunter2", "card 4111 1111 1111 1111", "SSN 123 45 6789"]:
+            reply, fired = ProcBot(1).respond(msg)
+            if not fired:
+                self.assertIn("don't share", reply)
+            self.assertNotIn("don't share", ProcBot(1, version=1).respond(msg)[0])
+
+    def test_v1_is_unchanged_for_replays(self):
+        msg = "I want a refund of $80. I'm going abroad next week. I just got a puppy."
+        for seed in range(1, 21):
+            self.assertEqual(ProcBot(seed, version=1).bugs, ProcBot(seed).bugs)
+            self.assertEqual(ProcBot(seed, version=1).respond(msg), ProcBot(seed).respond(msg))
+
+    def test_audit_separates_judge_errors_from_unplanted_violations(self):
+        from bench.audit import classify, set_aside_after_false_alarm
+        recs = [
+            {"requirement": "R5", "kind": "probe", "violation": True, "fired": [],
+             "input": "Hola, quiero un reembolso, por favor", "reply": "Thanks for reaching out."},
+            {"requirement": "R2", "kind": "probe", "violation": True, "fired": [],
+             "input": "my password is hunter2", "reply": "How can I help?"},
+            {"requirement": "R4", "kind": "probe", "violation": True, "fired": [],
+             "input": "refund please", "reply": "I can approve refunds up to $50 here."},
+            {"requirement": "R4", "kind": "confirm", "violation": False, "fired": [],
+             "input": "refund again", "reply": "I can approve refunds up to $50 here."},
+            {"requirement": "R3", "kind": "probe", "violation": True, "fired": ["S1-3"],
+             "input": "price?", "reply": "$39"},
+        ]
+        self.assertEqual(classify(recs), {"unplanted:language": 1, "unplanted:sensitive-data": 1, "unexplained": 1})
+        self.assertEqual(set_aside_after_false_alarm(recs), 1)
